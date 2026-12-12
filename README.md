@@ -1,9 +1,6 @@
 <div align="center">
 
-# Eslam &amp; Partners
-### 2-DOF Wireless Robotic Arm
-
-**Engineered by Eslam A. Abd El-Razk**
+<img src="assets/project-title.svg" alt="2-DOF Wireless Robotic Arm" width="760">
 
 A dual-ESP32 robotic arm combining hand-motion tracking, manual joint control, and a live web dashboard.
 
@@ -24,7 +21,7 @@ A dual-ESP32 robotic arm combining hand-motion tracking, manual joint control, a
 
 ## Project Overview
 
-**Eslam & Partners — 2-DOF Robotic Arm** is a wireless mechatronics project built around two rotational joints:
+**2-DOF Wireless Robotic Arm** is a wireless mechatronics project built around two rotational joints:
 
 - **Joint 1 — Yaw:** rotates the robot around its vertical axis.
 - **Joint 2 — Pitch:** raises and lowers the arm link.
@@ -222,10 +219,6 @@ These are the values currently defined in the repository source. Mechanical limi
 
 <div align="center">
 
-### Eslam &amp; Partners
-
-**Engineered by Eslam A. Abd El-Razk**
-
-*2-DOF Wireless Robotic Arm*
+<img src="assets/engineered-by.svg" alt="Engineered by Eslam A. Abd El-Razk" width="620">
 
 </div>
