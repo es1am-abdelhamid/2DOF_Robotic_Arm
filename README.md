@@ -85,7 +85,6 @@ The hand firmware sends packets in this format:
 
 ```text
 pitch,roll
-
 ```
 
 The source code uses a nominal 50 ms loop delay for transmission.
