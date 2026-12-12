@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+<title id="title">Animated 2-DOF robotic arm</title>
+<desc id="desc">A stylized two-joint robotic arm. The shoulder link continuously pitches while the base assembly sweeps to illustrate yaw motion.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#111a35"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00f5d4"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#818cf8"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dbeafe"/><stop offset=".48" stop-color="#64748b"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="1100" height="620" rx="28" fill="url(#bg)"/>
+<rect width="1100" height="620" rx="28" fill="url(#grid)"/>
+<path d="M45 80H1055" stroke="#334155" stroke-width="1"/>
+<text x="58" y="55" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3">ESLAM &amp; PARTNERS</text>
+<text x="1040" y="55" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" text-anchor="end" letter-spacing="2">2-DOF ROBOTIC ARM</text>
+
+<!-- Soft motion trails -->
+<path d="M500 275 Q650 125 825 250" fill="none" stroke="#00f5d4" stroke-opacity=".18" stroke-width="2" stroke-dasharray="7 9"/>
+<path d="M500 275 Q370 120 205 250" fill="none" stroke="#c084fc" stroke-opacity=".18" stroke-width="2" stroke-dasharray="7 9"/>
+<path d="M500 275 A170 170 0 0 1 670 445" fill="none" stroke="#00f5d4" stroke-opacity=".35" stroke-width="2" stroke-dasharray="5 8"/>
+<path d="M500 275 A170 170 0 0 0 330 445" fill="none" stroke="#c084fc" stroke-opacity=".35" stroke-width="2" stroke-dasharray="5 8"/>
+
+<!-- Ground -->
+<ellipse cx="500" cy="518" rx="250" ry="38" fill="#020617" opacity=".65"/>
+<ellipse cx="500" cy="510" rx="180" ry="22" fill="#0f2740" stroke="#38bdf8" stroke-opacity=".45" stroke-width="2"/>
+
+<!-- Base column -->
+<path d="M445 485 L455 325 Q500 300 545 325 L555 485 Q500 515 445 485Z" fill="url(#metal)" stroke="#94a3b8" stroke-width="2"/>
+<path d="M468 337 L470 480 M532 337 L530 480" stroke="#e2e8f0" stroke-opacity=".22" stroke-width="4"/>
+<ellipse cx="500" cy="325" rx="48" ry="17" fill="#334155" stroke="#67e8f9" stroke-width="3" filter="url(#glow)"/>
+
+<!-- Yaw assembly -->
+<g>
+  <animateTransform attributeName="transform" type="rotate" values="-12 500 325;12 500 325;-12 500 325" dur="5s" repeatCount="indefinite"/>
+  <ellipse cx="500" cy="319" rx="74" ry="20" fill="#172554" stroke="url(#cyan)" stroke-width="4"/>
+  <path d="M430 316 Q500 285 570 316 L560 340 Q500 365 440 340Z" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <ellipse cx="500" cy="316" rx="56" ry="14" fill="#0f172a" stroke="#00f5d4" stroke-width="2"/>
+  <circle cx="500" cy="310" r="27" fill="#334155" stroke="#e2e8f0" stroke-width="3"/>
+  <circle cx="500" cy="310" r="12" fill="#0f172a" stroke="#00f5d4" stroke-width="4"/>
+  <!-- Shoulder and pitching link -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-28 500 300;25 500 300;-28 500 300" dur="3.8s" repeatCount="indefinite"/>
+    <path d="M480 300 L463 190 Q500 165 537 190 L520 300Z" fill="url(#metal)" stroke="#cbd5e1" stroke-width="2"/>
+    <path d="M483 278 L475 204 M517 278 L525 204" stroke="#f8fafc" stroke-opacity=".3" stroke-width="4"/>
+    <circle cx="500" cy="194" r="31" fill="#1e293b" stroke="url(#pink)" stroke-width="7" filter="url(#glow)"/>
+    <circle cx="500" cy="194" r="12" fill="#0f172a" stroke="#e2e8f0" stroke-width="3"/>
+    <!-- Link 2 pitch arm -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-5 500 194;16 500 194;-5 500 194" dur="3.8s" repeatCount="indefinite"/>
+      <path d="M500 194 L710 130 Q731 153 717 178 L510 220Z" fill="url(#cyan)" stroke="#cffafe" stroke-width="3" filter="url(#glow)"/>
+      <path d="M530 199 L690 151" stroke="#ecfeff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="712" cy="154" r="20" fill="#1e293b" stroke="#f0abfc" stroke-width="5"/>
+      <circle cx="712" cy="154" r="7" fill="#0f172a" stroke="#fff" stroke-width="2"/>
+      <path d="M727 154 L770 154 L784 171 L770 188 L727 188Z" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+      <path d="M782 171 L815 171 M782 181 L812 181" stroke="#00f5d4" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+</g>
+
+<!-- Joint callouts -->
+<g font-family="Arial,sans-serif">
+  <path d="M570 326 L720 390 L820 390" fill="none" stroke="#00f5d4" stroke-width="2"/>
+  <circle cx="570" cy="326" r="5" fill="#00f5d4"/>
+  <text x="832" y="385" fill="#67e8f9" font-size="19" font-weight="700">JOINT 1 · YAW</text>
+  <text x="832" y="410" fill="#94a3b8" font-size="14">Base rotation</text>
+
+  <path d="M527 191 L720 100 L820 100" fill="none" stroke="#c084fc" stroke-width="2"/>
+  <circle cx="527" cy="191" r="5" fill="#c084fc"/>
+  <text x="832" y="95" fill="#d8b4fe" font-size="19" font-weight="700">JOINT 2 · PITCH</text>
+  <text x="832" y="120" fill="#94a3b8" font-size="14">Arm elevation</text>
+</g>
+
+<!-- Motion indicators -->
+<g font-family="Arial,sans-serif">
+  <rect x="58" y="455" width="230" height="88" rx="15" fill="#0f172a" stroke="#334155"/>
+  <circle cx="82" cy="484" r="6" fill="#00f5d4"><animate attributeName="opacity" values=".3;1;.3" dur="1.3s" repeatCount="indefinite"/></circle>
+  <text x="101" y="490" fill="#e2e8f0" font-size="16" font-weight="700">YAW MOTION</text>
+  <text x="82" y="520" fill="#94a3b8" font-size="13">Rotating base assembly</text>
+  <rect x="812" y="455" width="230" height="88" rx="15" fill="#0f172a" stroke="#334155"/>
+  <circle cx="836" cy="484" r="6" fill="#c084fc"><animate attributeName="opacity" values=".3;1;.3" dur="1.1s" repeatCount="indefinite"/></circle>
+  <text x="855" y="490" fill="#e2e8f0" font-size="16" font-weight="700">PITCH MOTION</text>
+  <text x="836" y="520" fill="#94a3b8" font-size="13">Oscillating arm link</text>
+</g>
+<text x="550" y="590" fill="#64748b" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" letter-spacing="2">ILLUSTRATIVE MOTION · NOT A LIVE HARDWARE FEED</text>
+</svg>
