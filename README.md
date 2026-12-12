@@ -28,7 +28,11 @@ A dual-ESP32 robotic arm combining hand-motion tracking, manual joint control, a
 
 The system uses two ESP32 boards. The **Central ESP32** is installed on the robot and handles motor control, encoder feedback, the web server, and communication with the hand controller. The **Hand ESP32** is worn by the operator and reads an MPU6050 inertial sensor to capture hand tilt.
 
-The robot can be operated from a browser dashboard in either Manual Control mode or Motion Tracking mode.\n\n<div align="center">\n  <img src="assets/control-workflow.svg" alt="Animated sensing, processing and actuation workflow" width="1000">\n</div>
+The robot can be operated from a browser dashboard in either Manual Control mode or Motion Tracking mode.
+
+<div align="center">
+  <img src="assets/control-workflow.svg" alt="Animated sensing, processing and actuation workflow" width="1000">
+</div>
 
 ## Animated Robot Preview
 
@@ -80,12 +84,13 @@ In Motion Tracking mode:
 The hand firmware sends packets in this format:
 
 ```text
-pitch,roll\n
+pitch,roll
+
 ```
 
 The source code uses a nominal 50 ms loop delay for transmission.
 
-## Live Dashboard & Telemetry\n\n<div align="center">\n  <img src="assets/control-workflow.svg" alt="Animated sensing to processing to actuation flow" width="900">\n</div>
+## Live Dashboard & Telemetry
 
 The web dashboard displays four motion/dynamics quantities for the selected joint:
 
@@ -109,7 +114,9 @@ The dashboard includes Joint 1 / Joint 2 selection, live value readouts, and plo
 | `assets/robot-arm-animation.svg` | Animated light-theme SVG illustration showing the yaw and pitch joints moving. |
 | `assets/system-architecture.svg` | Animated system architecture diagram showing network and control-data flow. |
 | `assets/project-title.svg` | Animated project title banner. |
-| `assets/engineered-by.svg` | Animated author credit banner. |\n| `assets/control-workflow.svg` | Animated sensing, processing, and actuation workflow. |\n| `assets/contact-banner.svg` | Animated contact email banner. |
+| `assets/engineered-by.svg` | Animated author credit banner. |
+| `assets/control-workflow.svg` | Animated sensing, processing, and actuation workflow. |
+| `assets/contact-banner.svg` | Animated contact email banner. |
 
 ### `central.ino` — Robot-Side Controller
 
@@ -193,7 +200,15 @@ These are the values currently defined in the repository source. Mechanical limi
 
 > **Configuration note:** The repository currently contains placeholder Wi-Fi credentials (`YOUR_HOTSPOT_NAME` and `YOUR_HOTSPOT_PASSWORD`). Replace them before uploading. The exact wiring and motor-driver hardware must match the pin definitions in the firmware.
 
-## Contact\n\n<div align="center">\n  <img src="assets/contact-banner.svg" alt="Contact email: eslamelshick@gmail.com" width="820">\n  <br>\n  Email: [eslamelshick@gmail.com](mailto:eslamelshick@gmail.com)\n</div>\n\n## Safety
+## Contact
+
+<div align="center">
+  <img src="assets/contact-banner.svg" alt="Contact email: eslamelshick@gmail.com" width="820">
+  <br>
+  Email: [eslamelshick@gmail.com](mailto:eslamelshick@gmail.com)
+</div>
+
+## Safety
 
 - Test the arm with low speed limits and conservative target positions first.
 - Keep hands, cables, and loose objects clear of moving joints.
