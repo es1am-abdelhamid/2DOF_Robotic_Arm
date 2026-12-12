@@ -12,7 +12,7 @@
 <rect width="1100" height="620" rx="28" fill="url(#bg)"/>
 <rect width="1100" height="620" rx="28" fill="url(#grid)"/>
 <path d="M45 80H1055" stroke="#334155" stroke-width="1"/>
-<text x="58" y="55" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3">ESLAM &amp; PARTNERS</text>
+<text x="58" y="55" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">WIRELESS MECHATRONICS</text>
 <text x="1040" y="55" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" text-anchor="end" letter-spacing="2">2-DOF ROBOTIC ARM</text>
 
 <!-- Soft motion trails -->
