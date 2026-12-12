@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img" aria-labelledby="t d">
+<title id="t">Contact Eslam</title><desc id="d">Animated glowing email contact banner.</desc>
+<defs><linearGradient id="g"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#34d399"/></linearGradient><filter id="glow" x="-25%" y="-80%" width="150%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="900" height="130" rx="18" fill="#07111f"/><rect x="2" y="2" width="896" height="126" rx="16" fill="none" stroke="#334155"/>
+<text x="450" y="43" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="4" fill="#94a3b8">GET IN TOUCH</text>
+<text x="450" y="86" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="800" fill="url(#g)" filter="url(#glow)">ESLAMELSHICK@GMAIL.COM<animate attributeName="opacity" values=".65;1;.65" dur="2s" repeatCount="indefinite"/></text>
+<path d="M250 108H650" stroke="url(#g)" stroke-width="2"><animate attributeName="stroke-dasharray" values="0 400;400 0;0 400" dur="4s" repeatCount="indefinite"/></path></svg>
