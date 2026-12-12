@@ -36,6 +36,9 @@ The animation above is an illustrative SVG model created for the repository READ
 
 ## Mechanical Design
 
+The complete mechanical design and assembly are also available on GrabCAD: [2-DOF Robotic Arm — Mechanical Design (Complete Assembly)](https://grabcad.com/library/2-dof-robotic-arm-mechanical-design-complete-assembly-1).
+
+
 <div align="center">
   <img src="Assem1.PNG" alt="Robotic arm mechanical assembly" width="820">
   <br>
@@ -44,32 +47,12 @@ The animation above is an illustrative SVG model created for the repository READ
 
 ## System Architecture
 
-```text
-                     Phone / Wi-Fi Hotspot
-                              |
-                    +---------------------+
-                    |  Shared Wi-Fi LAN   |
-                    +---------------------+
-                       /             \
-                      /               \
-          +------------------+   +-------------------+
-          | Central ESP32    |   | Hand ESP32        |
-          | Robot-mounted    |   | Hand-mounted      |
-          +------------------+   +-------------------+
-             |       |                    |
-             |       +<---- TCP:8080 -----+
-             |            pitch,roll
-             |
-       +-----+-------------------+
-       |                         |
-  Motor Drivers             HTTP Web Server
-       |                         |
-  Yaw + Pitch Motors        Browser Dashboard
-                                 |
-                      Manual / Motion Tracking
-                                 |
-                       Live Telemetry Charts
-```
+The diagram below illustrates the wireless links and the main control/data paths between the two ESP32 boards, motor drivers, and browser dashboard.
+
+
+<div align="center">
+  <img src="assets/system-architecture.svg" alt="Animated system architecture showing the two ESP32 controllers, Wi-Fi, TCP communication, motor drivers and web dashboard" width="1000">
+</div>
 
 Both ESP32 boards connect to the same Wi-Fi hotspot. The Central ESP32 provides the HTTP dashboard on port **80** and listens for hand-controller data over TCP port **8080**. The hand controller discovers the central board through the mDNS hostname `robotarm.local`.
 
@@ -123,7 +106,10 @@ The dashboard includes Joint 1 / Joint 2 selection, live value readouts, and plo
 | `central.ino` | Main firmware for the robot-mounted ESP32. It manages Wi-Fi, HTTP and TCP servers, motor outputs, encoder interrupts, PID control, operating modes, LCD status, and telemetry calculations. The web page is also embedded in this sketch. |
 | `hand.ino` | Firmware for the hand-mounted ESP32. It initializes and calibrates the MPU6050, calculates pitch and roll, filters the readings, connects to the central ESP32 through mDNS/TCP, and transmits motion packets. |
 | `web.html` | Standalone browser dashboard source containing the HTML structure, CSS styling, JavaScript controls, mode selection, demo preview, and telemetry charts. |
-| `assets/robot-arm-animation.svg` | Animated SVG illustration for the README preview, showing the yaw and pitch joints moving. |
+| `assets/robot-arm-animation.svg` | Animated light-theme SVG illustration showing the yaw and pitch joints moving. |
+| `assets/system-architecture.svg` | Animated system architecture diagram showing network and control-data flow. |
+| `assets/project-title.svg` | Animated project title banner. |
+| `assets/engineered-by.svg` | Animated author credit banner. |
 
 ### `central.ino` — Robot-Side Controller
 
